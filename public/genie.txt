@@ -1,0 +1,6 @@
+# Modele par prototypage
+-ce modele consiste à elaborer une premiere version simplifié ou partielle du logiciel appelé prototype qui sert de base à la comprehension
+et à  l evaluation des besoins.
+Ce prototype est ensuite affiné progresivement par des iterations successives jusqu' a aboutir au produit final répondant aux
+attentes des utilisateurs.
+Le prototypage permet de surmonter les difficultés lier à la validation des besoins

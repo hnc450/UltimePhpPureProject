@@ -6,6 +6,11 @@
             "name": "zetsu"
         }
     ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
     "require": {
         "altorouter/altorouter": "^2.0",
         "firebase/php-jwt": "^7.2",

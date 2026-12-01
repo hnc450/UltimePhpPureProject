@@ -19,7 +19,7 @@ final class Log extends AbstractMigration
      */
     public function change(): void
     {
-         $table = $this->table('log');
+         $table = $this->table('logs');
     
          $table->addForeignKey('user_id', 'users', 'id', ['delete' => 'SET_NULL', 'update' => 'NO_ACTION'])
                  ->addColumn('action', 'string', ['limit' => 255])
