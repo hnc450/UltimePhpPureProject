@@ -4,3 +4,44 @@ et à  l evaluation des besoins.
 Ce prototype est ensuite affiné progresivement par des iterations successives jusqu' a aboutir au produit final répondant aux
 attentes des utilisateurs.
 Le prototypage permet de surmonter les difficultés lier à la validation des besoins
+
+#Modele par increment 
+- est un modele iteratif qui consiste à developper successivement plusieurs increments chacun representant un sous ensemble
+fonctionnel du logiciel complet.
+Il se concentre sur le developpement et l'integration progressive  des parties du logiciel le point clé  est que chaque increment peut 
+suivre un modele de developpement classique (cascade , V ,...) mais le point clé est que l' integration est progresivement et que le logiciel
+peut etre livrer ou mis en service à la fin de chaque increment
+
+# Ingenierie de reutilisation
+
+- Dans la majorité des projets logiciel/
+Les approches orienté reutilisation reposent sur une large base des composants logiciels reutilisable.
+Les étapes  intermediaires d un processus orienté reutilisation sont :
+
+1. Analyse des composants
+2. Modification des exigences 
+3. Conception du systeme avec reutilisation
+4. Developpement et Integration
+
+
+# Method de developpement logiciel
+
+- Les methodes de developpement assistent une ou plusieurs phases du processus logiciel notament l analyse , la Conception, l implementation et la maintenance 
+une demarche structuré designe un demarche mise en oeuvre mis en oeuvre pour atteindre un objectif donné 
+
+* Methode compositionnelle et decompositionnelle:
+
+ - Les methodes decompositionnelles partent d'une vue global du systeme qu'elle decompose successivement en sous-ensemble
+ - Les methodes compositionnelles adoptent une approche ascendante 
+
+* Methode fonctionnelke et orienté objet 
+ - Les methodes fonctionnelles modelise le systeme comme un ensemble de fonction ou processus
+ - Les methodes orienté objetd decrivent les systemes comme une collection d'objet autonome qui encaspule à  la fois les 
+ données (attributs) et les comportements (méthodes)
+
+ * Methode adaptative ou agile 
+  - sont cenctrés  sur l adaptation rapide au changement , elle privilegit la collaboration , les livraisons frequentes et la flexibilité
+  fasse aux exigences qui evoluent en cours de projet 
+
+* Methode spécifique 
+- sont des methodes concuent pour repondre à des besoins particuliers  etroitement lier à un modele de cycle de vie 
